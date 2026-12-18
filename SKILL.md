@@ -42,7 +42,7 @@ Each form has one reference:
 | Website and app copy, interface strings, errors | [references/formats/product-copy.md](references/formats/product-copy.md) |
 | Documentation pages | [references/formats/documentation.md](references/formats/documentation.md) |
 | PR bodies, commit messages, changesets, changelogs, release notes | [references/formats/change-notes.md](references/formats/change-notes.md) |
-| Blogs, essays, technical articles, newsletters | [references/formats/blogs.md](references/formats/blogs.md) |
+| Blogs, essays, technical articles, newsletters, announcements | [references/formats/blogs.md](references/formats/blogs.md) |
 | Slides and presentation decks | [references/formats/slides.md](references/formats/slides.md) |
 | Books and manuscripts | [references/formats/books.md](references/formats/books.md) |
 

@@ -12,6 +12,14 @@ Write an opening the material earns. It might be a direct claim, a real scene, o
 
 An explanatory article can be longer because it teaches. Keep the example, intermediate reasoning, and limits needed for understanding. Shorten where the reader gains nothing, not wherever a sentence exceeds an arbitrary length.
 
+## Announcements
+
+An announcement tells readers that something changed and what it means for them, so it runs in news order. The first paragraph states who changed what, when, and the consequence the reader cares most about. A reader who stops there should still know what to do. The headline states that same result plainly.
+
+Each section heading names a question the reader has, and the section answers it in its first sentence. Headings shaped like the question work well when readers arrive worried ("Will my settings carry over? Most move on their own"). The story of why the change happened goes last, as background for readers who want it.
+
+Write the changes as paragraphs grouped by what the reader worries about. Keep a list or table for items readers look up one at a time, such as an old-to-new command mapping. Open each section with its answer instead of a sentence announcing what the section will cover. Cut thanks, mission statements, and recaps that repeat the opening.
+
 ## Original example
 
 Notes: the author moved image decoding out of a loop; ten repeated images previously caused ten decodes; in a local test rendering fell from 120 ms to 80 ms; distinct images are untested.
