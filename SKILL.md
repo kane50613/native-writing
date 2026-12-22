@@ -22,6 +22,7 @@ Pick the branch from the request. Step 2 reads the files its row lists.
 | Write or edit | Drafting or revising prose, including a few paragraphs inside a docs page. The default. | 1–4 | Language guide, the form's reference, both composition files |
 | Documentation page | Writing a new README, tutorial, how-to, reference page, or help article, or rewriting most of one | 1–5 | Language guide, `documentation.md`, both composition files. Step 5 reads `cold-reader.md`. |
 | Change notes | A PR body, commit message, changeset, changelog entry, or release note | 1–4 | Language guide, `change-notes.md`. A PR body also reads both composition files. |
+| Interface | Any words inside a product: buttons, labels, settings, errors, confirmations, empty states, notifications, and bot replies | 1–4 | Language guide, `interface-text.md`. For 台灣繁中, `languages/zh-TW/interface.md` replaces `composition.md`. |
 | Review | Critique or alternatives, with the text left unchanged | 1, 2, 4 | The files Write or edit would read for this text |
 | Docs structure | Organizing or auditing a documentation site's navigation | Those in `docs-structure.md` | `docs-structure.md`, which reads `tree-test.md`. Add the language guide for new labels. |
 | Message or reply | A chat message or an ordinary reply | 1–4 | Language guide only, skipped when already in context |
@@ -29,7 +30,7 @@ Pick the branch from the request. Step 2 reads the files its row lists.
 Files, all under `references/`:
 
 - **Language guides.** [English](references/languages/en/guide.md), [台灣繁中](references/languages/zh-TW/guide.md) with the required [terminology](references/languages/zh-TW/terminology.md) and [composition](references/languages/zh-TW/composition.md), [简体中文](references/languages/zh-CN/guide.md), [日本語](references/languages/ja/guide.md).
-- **Form references.** [Product copy](references/formats/product-copy.md) for website and app copy, interface strings, and errors. [Documentation](references/formats/documentation.md). [Change notes](references/formats/change-notes.md). [Blogs](references/formats/blogs.md) for essays, articles, and newsletters. [Slides](references/formats/slides.md). [Books](references/formats/books.md).
+- **Form references.** [Interface text](references/formats/interface-text.md), with its [台灣繁中 companion](references/languages/zh-TW/interface.md). [Marketing copy](references/formats/product-copy.md) for landing pages, pricing, and store listings. [Documentation](references/formats/documentation.md). [Change notes](references/formats/change-notes.md). [Blogs](references/formats/blogs.md) for essays, articles, and newsletters. [Slides](references/formats/slides.md). [Books](references/formats/books.md).
 - **Composition.** [Paragraphs](references/composition/paragraphs.md) and [lists](references/composition/lists.md).
 - **Procedures.** [Cold reader](references/review/cold-reader.md), [tree test](references/review/tree-test.md), and [docs structure](references/formats/docs-structure.md).
 

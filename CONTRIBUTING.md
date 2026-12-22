@@ -15,13 +15,15 @@ references/
       guide.md                 Taiwan Mandarin
       terminology.md           Taiwan vocabulary
       composition.md           Taiwan paragraphs, sentences, and lists
+      interface.md             Taiwan buttons, messages, and errors
     <language-tag>/
       punctuation.md           Punctuation by context
   composition/                 Paragraphs and lists, shared across forms
     paragraphs.md
     lists.md
   formats/                     Rules for one form, shared across languages
-    product-copy.md
+    interface-text.md          Words inside a product
+    product-copy.md            Marketing pages
     documentation.md
     docs-structure.md
     change-notes.md
