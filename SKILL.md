@@ -30,7 +30,7 @@ Pick the branch from the request. Step 2 reads the files its row lists.
 Files, all under `references/`:
 
 - **Language guides.** [English](references/languages/en/guide.md), [台灣繁中](references/languages/zh-TW/guide.md) with the required [terminology](references/languages/zh-TW/terminology.md) and [composition](references/languages/zh-TW/composition.md), [简体中文](references/languages/zh-CN/guide.md), [日本語](references/languages/ja/guide.md).
-- **Form references.** [Interface text](references/formats/interface-text.md), with its [台灣繁中 companion](references/languages/zh-TW/interface.md). [Marketing copy](references/formats/product-copy.md) for landing pages, pricing, and store listings. [Documentation](references/formats/documentation.md). [Change notes](references/formats/change-notes.md). [Blogs](references/formats/blogs.md) for essays, articles, and newsletters. [Slides](references/formats/slides.md). [Books](references/formats/books.md).
+- **Form references.** [Interface text](references/formats/interface-text.md), with its [台灣繁中 companion](references/languages/zh-TW/interface.md). [Marketing copy](references/formats/product-copy.md) for landing pages, pricing, and store listings. [Documentation](references/formats/documentation.md). [Change notes](references/formats/change-notes.md). [Blogs](references/formats/blogs.md) for essays, articles, newsletters, and announcements. [Slides](references/formats/slides.md). [Books](references/formats/books.md).
 - **Composition.** [Paragraphs](references/composition/paragraphs.md) and [lists](references/composition/lists.md).
 - **Procedures.** [Cold reader](references/review/cold-reader.md), [tree test](references/review/tree-test.md), and [docs structure](references/formats/docs-structure.md).
 
