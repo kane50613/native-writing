@@ -15,38 +15,23 @@ Write so the reader follows the thought on the **first read**. The reader never 
 
 ## Branches
 
-Pick the branch from the request. The last column lists every file the branch reads at step 2. The tables after this one give each file's path.
+Pick the branch from the request. Step 2 reads the files its row lists.
 
 | Branch | Use it for | Steps | Read at step 2 |
 | --- | --- | --- | --- |
-| Write or edit | Drafting or revising prose, including a few paragraphs inside a docs page. The default. | 1–4 | Language guide, the form reference from the form table below, both composition files |
-| Documentation page | Writing a new README, tutorial, how-to, reference page, or help article, or rewriting most of one | 1–5 | Language guide, `documentation.md` as the form reference, both composition files. Step 5 reads `cold-reader.md`. |
-| Change notes | A PR body, commit message, changeset, changelog entry, or release note | 1–4 | Language guide, `change-notes.md` as the form reference, both composition files |
-| Review | Critique or alternatives, with the text left unchanged | 1, 2, 4 | The same files Write or edit would read for this text |
-| Docs structure | Organizing or auditing a documentation site's navigation | The steps in `docs-structure.md`, which also define when it is done | `docs-structure.md`. Its step 2 reads `tree-test.md`. Add the language guide when you write new labels. |
-| Message or reply | A chat message or an ordinary reply | 1–4 | Language guide only. Skip step 2 when the guide is already in context. |
+| Write or edit | Drafting or revising prose, including a few paragraphs inside a docs page. The default. | 1–4 | Language guide, the form's reference, both composition files |
+| Documentation page | Writing a new README, tutorial, how-to, reference page, or help article, or rewriting most of one | 1–5 | Language guide, `documentation.md`, both composition files. Step 5 reads `cold-reader.md`. |
+| Change notes | A PR body, commit message, changeset, changelog entry, or release note | 1–4 | Language guide, `change-notes.md`. A PR body also reads both composition files. |
+| Review | Critique or alternatives, with the text left unchanged | 1, 2, 4 | The files Write or edit would read for this text |
+| Docs structure | Organizing or auditing a documentation site's navigation | Those in `docs-structure.md` | `docs-structure.md`, which reads `tree-test.md`. Add the language guide for new labels. |
+| Message or reply | A chat message or an ordinary reply | 1–4 | Language guide only, skipped when already in context |
 
-Each output language has one guide:
+Files, all under `references/`:
 
-| Language | Guide |
-| --- | --- |
-| English | [references/languages/en/guide.md](references/languages/en/guide.md) |
-| 台灣繁中 | [references/languages/zh-TW/guide.md](references/languages/zh-TW/guide.md), plus the required [references/languages/zh-TW/terminology.md](references/languages/zh-TW/terminology.md) and [references/languages/zh-TW/composition.md](references/languages/zh-TW/composition.md) |
-| 简体中文 | [references/languages/zh-CN/guide.md](references/languages/zh-CN/guide.md) |
-| 日本語 | [references/languages/ja/guide.md](references/languages/ja/guide.md) |
-
-Each form has one reference:
-
-| Form | Reference |
-| --- | --- |
-| Website and app copy, interface strings, errors | [references/formats/product-copy.md](references/formats/product-copy.md) |
-| Documentation pages | [references/formats/documentation.md](references/formats/documentation.md) |
-| PR bodies, commit messages, changesets, changelogs, release notes | [references/formats/change-notes.md](references/formats/change-notes.md) |
-| Blogs, essays, technical articles, newsletters | [references/formats/blogs.md](references/formats/blogs.md) |
-| Slides and presentation decks | [references/formats/slides.md](references/formats/slides.md) |
-| Books and manuscripts | [references/formats/books.md](references/formats/books.md) |
-
-The composition files are [references/composition/paragraphs.md](references/composition/paragraphs.md) and [references/composition/lists.md](references/composition/lists.md). The review procedures are [references/review/cold-reader.md](references/review/cold-reader.md) and [references/review/tree-test.md](references/review/tree-test.md). The site procedure is [references/formats/docs-structure.md](references/formats/docs-structure.md).
+- **Language guides.** [English](references/languages/en/guide.md), [台灣繁中](references/languages/zh-TW/guide.md) with the required [terminology](references/languages/zh-TW/terminology.md) and [composition](references/languages/zh-TW/composition.md), [简体中文](references/languages/zh-CN/guide.md), [日本語](references/languages/ja/guide.md).
+- **Form references.** [Product copy](references/formats/product-copy.md) for website and app copy, interface strings, and errors. [Documentation](references/formats/documentation.md). [Change notes](references/formats/change-notes.md). [Blogs](references/formats/blogs.md) for essays, articles, and newsletters. [Slides](references/formats/slides.md). [Books](references/formats/books.md).
+- **Composition.** [Paragraphs](references/composition/paragraphs.md) and [lists](references/composition/lists.md).
+- **Procedures.** [Cold reader](references/review/cold-reader.md), [tree test](references/review/tree-test.md), and [docs structure](references/formats/docs-structure.md).
 
 ## Steps
 
@@ -62,11 +47,11 @@ The composition files are [references/composition/paragraphs.md](references/comp
 
 ## Editorial judgment
 
-- Give the actor and action when they matter. Keep the same name for the same thing. Use an established technical term when it is clearer than a paraphrase, and explain it for readers who need that help. Unpack newly coined labels into what actually happens.
-- Let sentence length follow the thought. Keep the connective words that explain cause, sequence, conditions, or disagreement. Use paragraphs for developed ideas, lists for parallel items the reader needs to scan, and headings when they help navigate a longer piece.
-- Preserve the author's warmth, frustration, humor, and degree of politeness. Express those through the situation and the writer's actual stance. Anecdotes, opinions, emotions, measurements, sources, and experience come only from the input.
-- Treat punctuation, familiar idioms, repeated words, and groups of three as ordinary tools. Change them when they obstruct this passage. Follow the language guide's punctuation reference for the actual surface: a short message, developed prose, a manuscript, and an interface label need different treatment. Preserve useful sentence boundaries, relationships, and intentional rhythm. Style editing is not an AI-authorship test.
-- Replace vague praise with its supported substance. If the input gives no substance, retain only what it actually establishes and flag a material gap briefly. Keep an unspecified improvement unspecified and a tentative result tentative. Fact-checking, when requested, is a separate operation from preserving meaning during an edit.
+- Give the actor and action when they matter. Keep one name for one thing. Prefer an established technical term to a paraphrase, explained for readers who need it. Unpack coined labels into what actually happens.
+- Let sentence length follow the thought, and keep the connectives that carry cause, sequence, condition, or disagreement. Use lists only for parallel items the reader scans.
+- Preserve the author's warmth, frustration, humor, and politeness through the situation and their actual stance.
+- Treat punctuation, idioms, repetition, and groups of three as ordinary tools, changed only where they obstruct the passage. Style editing is not an AI-authorship test.
+- Replace vague praise with its supported substance, or keep only what the input establishes. A tentative result stays tentative.
 
 ## Delivery
 

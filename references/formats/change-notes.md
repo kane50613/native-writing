@@ -49,7 +49,7 @@ Name the actor and the event, then the consequence:
 
 ## Commit message
 
-Match the subject style in the repository's recent history. The subject names the outcome a user sees, not the mechanism: "Support `display: table`", not "Lay out tables on the grid algorithm". A body, when the change needs one, gives the reason the diff cannot show.
+Take the subject's prefix and mood from the repository's recent history. The subject names the outcome a user sees, not the mechanism: "Support `display: table`", not "Lay out tables on the grid algorithm". It is one clause stating what the code now does, and it ends there: "Raster: sample a clamped image bilinearly". The implementation it matches, its reason, and its benefit go in the body, which a change needs only when the diff cannot show them.
 
 ## Changeset and release note
 
