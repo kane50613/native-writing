@@ -1,0 +1,8 @@
+{
+  "id": "zh-ms-access",
+  "language": "zh-TW",
+  "kind": "slop",
+  "form": "開發者文件的一節",
+  "source": "Machine translation by Microsoft Learn, CC BY 4.0, https://learn.microsoft.com/zh-tw/windows/win32/fileio/file-security-and-access-rights",
+  "text": "當您呼叫 CreateFile、CreateDirectory 或 CreateDirectoryEx 函式時，您可以指定檔案或目錄的安全性描述元。 如果您指定 NULLlpSecurityAttributes 參數，檔案或目錄會取得預設的安全性描述元。 檔案或目錄的預設安全性描述元中的訪問控制清單 （ACL） 會繼承自其父目錄。 請注意，只有在新建立檔案或目錄時，才會指派預設的安全性描述元，而不是重新命名或移動它時。\n\n若要擷取檔案或目錄對象的安全性描述元，請呼叫 GetNamedSecurityInfo 或 GetSecurityInfo 函式。 若要變更檔案或目錄對象的安全性描述元，請呼叫 SetNamedSecurityInfo 或 SetSecurityInfo 函式。"
+}

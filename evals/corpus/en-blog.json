@@ -1,0 +1,15 @@
+{
+  "id": "en-blog",
+  "language": "en",
+  "kind": "slop",
+  "form": "the opening of a personal engineering blog post",
+  "source": "Written by claude-haiku-4-5 or later from these facts, asked only to be professional and engaging",
+  "facts": [
+    "I replaced our Redis cache with a table in Postgres",
+    "Two people run the service",
+    "p95 went from 4 ms to 9 ms",
+    "We deleted one server and its alerts",
+    "I would not do it above a few thousand requests per second, but I have not tested that"
+  ],
+  "text": "We removed Redis from our stack last quarter and stored our cache in a Postgres table instead. It's a choice I expected to regret, and so far I don't. Two engineers run this service, and our priorities are simplicity and fewer moving parts. Every component we run is one more thing we have to patch, monitor, and wake up for. So when I looked at our architecture and saw a cache that mostly held data we could just as easily fetch from the database we already operated, I wanted to know whether we needed it at all.\n\nThe results were better than I expected, though not perfect. Our p95 latency rose from 4 ms to 9 ms, which is a real cost, but one our users haven't noticed. In exchange, we deleted an entire server, its monitoring, its failover configuration, and the alerts that came with them. Fewer systems means fewer failure modes, and for a team our size, that matters more than shaving milliseconds.\n\nThis approach has limits, and I want to be clear about them. I would not recommend it for workloads above a few thousand requests per second. I haven't tested that range, so I can't say where the breaking point is. What follows is an account of what we did, what we measured, and where I'd draw the line."
+}

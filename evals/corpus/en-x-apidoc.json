@@ -1,0 +1,17 @@
+{
+  "id": "en-x-apidoc",
+  "language": "en",
+  "kind": "slop",
+  "form": "a developer documentation section",
+  "source": "Written by claude-haiku from these facts, with no style instruction",
+  "facts": [
+    "Topic: rate limits",
+    "100 requests per minute per API key",
+    "Response header X-Remaining shows what is left",
+    "Over the limit answers 429 with Retry-After in seconds",
+    "Limits reset at the start of each minute",
+    "Batch endpoints count as one request for up to 50 items",
+    "Test keys share one limit across the organization"
+  ],
+  "text": "# Rate Limits\n\nThe API limits how many requests each API key can make. This protects service stability and ensures fair access for all users.\n\n## Limits\n\n- **Requests per minute:** Each API key may make up to **100 requests per minute**.\n- **Test keys:** All test keys in an organization share a single limit. Requests made with any test key count against the same shared pool of 100 requests per minute.\n- **Batch endpoints:** A batch request counts as **one request** regardless of how many items it contains, for up to **50 items** per batch. Submitting more than 50 items requires additional requests.\n\n## Reset Window\n\nRate limits reset at the start of each minute. The counter does not roll over on a sliding window, so a burst at the end of one minute does not reduce capacity at the start of the next.\n\n## Checking Your Remaining Quota\n\nEvery response includes the `X-Remaining` header, which indicates how many requests remain in the current minute for your API key. Use this value to throttle your client before you reach the limit.\n\n```\nX-Remaining: 42\n```\n\n## Handling Rate Limit Errors\n\nWhen you exceed the limit, the API responds with HTTP status **`429 Too Many Requests`**. The response includes a `Retry-After` header, whose value is the number of seconds to wait before retrying.\n\n```\nHTTP/1.1 429 Too Many Requests\nRetry-After: 17\n```\n\nRecommended handling:\n\n1. On receiving a `429`, read the `Retry-After` value.\n2. Wait at least that many seconds before sending another request.\n3. Retry the request. If it fails again with `429`, wait and retry again.\n\nDo not send further requests while waiting. Continuing to send requests after a `429` extends the time before your quota is available.\n\n## Best Practices\n\n- Monitor `X-Remaining` and slow down as it approaches zero.\n- Use batch endpoints to combine up to 50 items into a single request.\n- Use separate API keys for separate workloads, keeping in mind that each key has its own limit.\n- Use test keys sparingly during development, since they share one limit across your organization."
+}

@@ -1,6 +1,6 @@
 # Lists or prose
 
-Read this before drafting, and again before turning prose into a list or a list into prose. Major style guides recommend lists because readers scan web pages. Critics of bullet-heavy writing point out that a list hides how its items relate. Both are right about different content, so decide by the relationship between the items. For 台灣繁中, also read [the zh-TW composition reference](../languages/zh-TW/composition.md), which covers enumeration commas and one-item-per-line notices.
+Read this before drafting. When editing, leave a list as a list unless its items depend on each other and the reader cannot tell how. Major style guides recommend lists because readers scan web pages. Critics of bullet-heavy writing point out that a list hides how its items relate. Both are right about different content, so decide by the relationship between the items.
 
 ## Decide by the relationship
 
@@ -29,13 +29,3 @@ Rewrite: “Takumi retries a request when any of these happens:
 - The server responds with HTTP 408, 429, 500, 502, 503, or 504.”
 
 The three conditions lead to the same outcome, so the "also" between them carried no information. A rule like “Takumi waits for `Retry-After`, unless it asks for more than one second” stays a sentence, because "unless" is the content.
-
-## Sources
-
-- Google, [Lists](https://developers.google.com/style/lists): lists suit sequential information or a simple collection of items, introduced by a complete sentence.
-- Microsoft, [Lists](https://learn.microsoft.com/en-us/style-guide/scannable-content/lists): two to seven items, short and consistent in structure.
-- GOV.UK, [A to Z style guide, bullet points](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/): always use a lead-in line, one sentence per bullet.
-- Federal plain language guidelines, [use lists](https://github.com/GSA/plainlanguage.gov/blob/main/_pages/guidelines/organize/use-lists.md): lists suit items, conditions, and exceptions.
-- Jakob Nielsen, [How Users Read on the Web](https://www.nngroup.com/articles/how-users-read-on-the-web/) (1997): most users scanned, and a scannable layout measured 47% better usability.
-- Edward Tufte, [The Cognitive Style of PowerPoint](https://www.edwardtufte.com/notebook/new-edition-of-the-cognitive-style-of-powerpoint/) (2003): bullet outlines let the presenter skip tying the information together.
-- Jeff Bezos, 2004 email on narrative memos, [as quoted by CNBC](https://www.cnbc.com/2018/04/23/what-jeff-bezos-learned-from-requiring-6-page-memos-at-amazon.html): narrative structure forces better thought about what is more important than what.

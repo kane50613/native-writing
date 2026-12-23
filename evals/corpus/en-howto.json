@@ -1,0 +1,17 @@
+{
+  "id": "en-howto",
+  "language": "en",
+  "kind": "slop",
+  "form": "a help-center article",
+  "source": "Written by claude-haiku-4-5 or later from these facts, asked only to be professional and engaging",
+  "facts": [
+    "Task: move a workspace to another owner",
+    "Only the current owner can do it",
+    "Settings > Workspace > Transfer ownership",
+    "The new owner must already be an admin",
+    "They get an email and have 7 days to accept",
+    "Billing details do not move; the new owner adds a card",
+    "Until they accept, nothing changes"
+  ],
+  "text": "# How to Transfer Workspace Ownership\n\nNeed to hand off your workspace to a colleague? You can transfer ownership to another admin in just a few steps. Here's what to know before you start.\n\n## Before You Begin\n\n- **Only the current owner can transfer ownership.** If you're not the owner, ask the current owner to start the transfer.\n- **The new owner must already be an admin.** If your teammate isn't an admin yet, update their role first.\n\n## Transfer Ownership\n\n1. Go to **Settings** and select **Workspace**.\n2. Select **Transfer ownership**.\n3. Choose the admin who will become the new owner.\n4. Confirm the transfer.\n\n## What Happens Next\n\nThe new owner receives an email invitation to accept ownership. They have **7 days** to accept.\n\nUntil they accept, your workspace stays the same. You remain the owner, and nothing about your access or settings changes. If the invitation expires before it's accepted, you can send a new one.\n\n## Billing Details\n\nBilling information doesn't transfer with the workspace. After the new owner accepts, they'll need to add their own payment card to manage billing. Until they do, make sure your subscription stays active so your workspace isn't interrupted."
+}

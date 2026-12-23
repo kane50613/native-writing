@@ -1,0 +1,16 @@
+{
+  "id": "en-x-feature",
+  "language": "en",
+  "kind": "slop",
+  "form": "a feature announcement blog post",
+  "source": "Written by gemini-4-neon-low from these facts, with no style instruction",
+  "facts": [
+    "Product: Plotnote, a note app for gardeners",
+    "Notes can now have a reminder that repeats each season",
+    "Reminders use the frost dates of the user's postcode",
+    "Only works in the US, Canada and the UK so far",
+    "Suggested by users in a forum thread with 212 votes",
+    "Included in all plans"
+  ],
+  "text": "# Seasonal Reminders Are Here\n\nGardening doesn't run on fixed calendar dates. A note you jotted down last autumn about moving the hydrangeas or starting peppers indoors only helps if you actually see it when the weather turns.\n\nStarting today, you can add a repeating seasonal reminder to any note in Plotnote.\n\nInstead of picking a static date like March 15, Plotnote ties your reminders to the frost dates for your postcode. Set a note to resurface two weeks before your last spring frost, right after your first autumn frost, or at the start of each growing season—and it will repeat automatically every year, adjusted for where you garden.\n\nThis feature came straight from you. It started as a suggestion in our community forum and grew to 212 votes, making it one of the most requested additions to Plotnote. Thank you to everyone who chimed in with how you plan your beds and track your seasons.\n\n**Availability**\n\nSeasonal reminders are included in all Plotnote plans, at no extra cost.\n\nAt launch, postcode-based frost dates are supported in the US, Canada, and the UK. If you garden outside those regions, we're working on expanding our frost data and will share updates as more countries go live.\n\nOpen any note in Plotnote and tap the reminder icon to set your first seasonal reminder."
+}

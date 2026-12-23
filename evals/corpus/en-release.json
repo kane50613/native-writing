@@ -1,0 +1,16 @@
+{
+  "id": "en-release",
+  "language": "en",
+  "kind": "slop",
+  "form": "a release announcement for a developer library",
+  "source": "Written by claude-haiku-4-5 or later from these facts, asked only to be professional and engaging",
+  "facts": [
+    "Library: queue-lite 3.0",
+    "Jobs can now be delayed with delayMs",
+    "Workers retry 5 times instead of 3 by default",
+    "Breaking: Node 18 is no longer supported",
+    "Breaking: `queue.add` returns a job ID string instead of a Job object",
+    "Memory use fell from 210 MB to 140 MB in one test with 100,000 waiting jobs"
+  ],
+  "text": "# queue-lite 3.0 is here\n\nWe're excited to announce queue-lite 3.0, our biggest release yet. It brings new scheduling flexibility, more resilient workers, and a substantial reduction in memory usage, along with a few breaking changes that are worth reviewing before you upgrade.\n\n## Highlights\n\n**Delayed jobs.** Schedule work for later with the new `delayMs` option. Jobs are held until the delay has elapsed, then enter the queue for processing, with no external scheduler required.\n\n**More resilient workers.** Workers now retry failed jobs up to 5 times by default, up from 3. Transient failures are more likely to recover on their own without manual intervention.\n\n**Lower memory footprint.** In one test with 100,000 waiting jobs, memory usage dropped from 210 MB to 140 MB, roughly a one-third reduction. Large backlogs now cost noticeably less to hold in memory.\n\n## Breaking changes\n\n**Node 18 is no longer supported.** Please upgrade to a currently supported Node.js LTS release before installing queue-lite 3.0.\n\n**`queue.add` now returns a job ID.** The method resolves to a job ID string instead of a `Job` object. If your code reads properties or calls methods on the returned value, update it to use the ID and fetch the job separately when needed.\n\n## Upgrading\n\nReview the breaking changes above, update your Node.js version if needed, and adjust any code that depends on the return value of `queue.add`. Then install the new release:\n\n```bash\nnpm install queue-lite@3\n```\n\nWe'd love to hear how queue-lite 3.0 works for you. Share feedback, report issues, or contribute on GitHub."
+}

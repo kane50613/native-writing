@@ -1,0 +1,13 @@
+{
+  "id": "zh-human-kotlin",
+  "language": "zh-TW",
+  "kind": "human",
+  "form": "個人技術部落格的段落",
+  "source": "Written by a person in 2018. Fetched when the benchmark runs, because it belongs to its author.",
+  "fetch": {
+    "ithelp": "10204000",
+    "from": 3,
+    "to": 5,
+    "sha256": "ea0a9aaa80be095b399fd0d171845d87b9c6555425b054197a89f5cd6f5db56a"
+  }
+}
