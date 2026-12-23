@@ -32,7 +32,7 @@ const ROOT = join(import.meta.dir, "..");
 const CORPUS = join(import.meta.dir, "corpus");
 const RESULTS = join(import.meta.dir, "results");
 const WRITER = "sonnet";
-const JUDGES = ["opus", "gemini-4-neon-high"];
+const JUDGES = ["opus", "gemini-4-neon"];
 // Mostly waiting on the network, so a few more than the machine has cores to spare is fine.
 const LANES = 5;
 
@@ -54,30 +54,38 @@ async function corpus(): Promise<(Entry & { text: string })[]> {
   );
 }
 
-/** Text that belongs to someone else is read from its page once and kept out of git. */
+/**
+ * Text that belongs to someone else is read from its page once and kept out of git. It must be the text that was
+ * reviewed when the entry was added, since whoever owns the page can change it and models are about to read it.
+ */
 async function fetchText({ fetch: from, id }: Entry): Promise<string> {
   if (!from) throw new Error(`${id} has neither text nor a place to fetch it`);
   const cache = Bun.file(join(RESULTS, "fetched", `${id}.txt`));
-  if (await cache.exists()) return cache.text();
+  const isCached = await cache.exists();
+  const text = isCached ? await cache.text() : await download(from);
 
-  let text = "";
+  if (createHash("sha256").update(text).digest("hex") !== from.sha256) {
+    throw new Error(
+      `${id} is not the text that was reviewed. ${isCached ? "Delete evals/results/fetched and try again" : "Read it again and update its sha256, or remove the entry"}.`,
+    );
+  }
+  if (!isCached) await Bun.write(cache, text);
+  return text;
+}
+
+async function download(from: NonNullable<Entry["fetch"]>): Promise<string> {
   if (from.pr) {
     const [repo, number] = from.pr.split("#");
-    text = (await $`gh api repos/${repo}/pulls/${number} --jq .body`.text()).trimEnd();
-  } else {
-    const page = await (await fetch(`https://ithelp.ithome.com.tw/articles/${from.ithelp}`)).text();
-    const body = /markdown__style">([\s\S]*?)<\/div>\s*<\/div>/.exec(page)?.[1] ?? "";
-    text = [...body.matchAll(/<p>([\s\S]*?)<\/p>/g)]
-      .map(([, html = ""]) => plain(html))
-      .filter((paragraph) => paragraph.length > 30)
-      .slice(from.from, from.to)
-      .join("\n\n");
+    return (await $`gh api repos/${repo}/pulls/${number} --jq .body`.text()).trimEnd();
   }
-  if (createHash("sha256").update(text).digest("hex") !== from.sha256) {
-    console.warn(`${id} has changed since it was added`);
-  }
-  await Bun.write(cache, text);
-  return text;
+
+  const page = await (await fetch(`https://ithelp.ithome.com.tw/articles/${from.ithelp}`)).text();
+  const body = /markdown__style">([\s\S]*?)<\/div>\s*<\/div>/.exec(page)?.[1] ?? "";
+  return [...body.matchAll(/<p>([\s\S]*?)<\/p>/g)]
+    .map(([, html = ""]) => plain(html))
+    .filter((paragraph) => paragraph.length > 30)
+    .slice(from.from, from.to)
+    .join("\n\n");
 }
 
 const ENTITIES: Record<string, string> = { "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#039;": "'", "&amp;": "&" };
@@ -161,13 +169,32 @@ ${first}
 ${second}
 </text2>
 
-Do not use tools. Answer with one JSON object and nothing else:
+Answer with one JSON object and nothing else:
 {"better": "1" | "2" | "tie", "lost1": [facts text 1 dropped or changed], "lost2": [...], "invented1": [claims text 1 makes without support], "invented2": [...], "weak1": [up to 3 exact quotes from text 1 that are empty, unnatural or need rereading], "weak2": [...], "reason": "one sentence"}`;
+
+/** Called over HTTP rather than through an agent, since the judge reads text from strangers and should have nothing to act with. */
+async function gemini(model: string, prompt: string): Promise<string> {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error("Set GEMINI_API_KEY, from https://aistudio.google.com/apikey");
+
+  const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-goog-api-key": key },
+    body: JSON.stringify({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: "application/json" },
+    }),
+  });
+  if (!response.ok) throw new Error(`${model} answered ${response.status}: ${(await response.text()).slice(0, 200)}`);
+
+  const { candidates = [] } = await response.json();
+  return (candidates[0]?.content?.parts ?? []).map((part: { text?: string }) => part.text ?? "").join("");
+}
 
 async function ask(judge: string, prompt: string): Promise<Verdict> {
   for (let attempt = 0; ; attempt++) {
     const answer = judge.startsWith("gemini")
-      ? await $`agy -p ${prompt} --model ${judge} --disable-slash-commands --new-project`.cwd("/tmp").quiet().nothrow().text()
+      ? await gemini(judge, prompt)
       : await claude(judge, "You compare texts fairly.", prompt);
     const json = /\{[\s\S]*\}/.exec(answer)?.[0];
     try {

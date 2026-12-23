@@ -11,7 +11,7 @@ The corpus has two kinds of text, because the skill has to do opposite things wi
 - **Slop** should get better. It is model output in its default voice, with the list of facts it was written from, pull request bodies written by an agent, and machine-translated documentation.
 - **Human** text is already good and should survive. It is SQLite's documentation and two blog posts from 2018.
 
-You need the `claude` and `agy` commands, signed in. Text that belongs to someone else is fetched on the first run and stays out of git, as do the results.
+You need the `claude` and `gh` commands, signed in, and a Gemini API key in `GEMINI_API_KEY`. Text that belongs to someone else is fetched on the first run and stays out of git, as do the results. A run stops at a text that has changed since it was added. Neither the writer nor the judges have any tools, because some of what they read comes from strangers.
 
 ```sh
 bun evals/bench.ts write --label plain
@@ -30,7 +30,7 @@ bun evals/bench.ts judge --a plain --b mine
 
 ### Results
 
-Measured on 2026-12-24 with Claude Sonnet 5.6 writing at high effort, and Claude Opus and Gemini Neon judging. Each number counts verdicts, two for each text. The opponent is the same model asked in one sentence to make the text easy to follow.
+Measured on 2026-12-24 with Claude Sonnet 5.6 writing at high effort, and Claude Opus and Gemini Neon judging. Gemini ran through the `agy` command at the time, and the benchmark now calls its API. Each number counts verdicts, two for each text. The opponent is the same model asked in one sentence to make the text easy to follow.
 
 | Skill | Slop | Slop in unseen texts | Human text | All |
 | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Both judges preferred the new version, Opus by 29 to 9 and Gemini by 31 to 5. On
 What this does not show:
 
 - Only editing was measured, in English and 台灣繁中. Drafting, interface text, 简体中文 and 日本語 were not.
+- Verdicts move a little between runs. Judging the unseen texts again gave 12 won and 4 lost.
 - Judges are models, and 38 texts are few. A fluent reader should still look at the output.
 - An editor cannot tell which claims in a source are made up. Both sides kept nearly all of them.
 
