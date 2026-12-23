@@ -23,7 +23,7 @@ references/
     lists.md
   formats/                     Rules for one form, shared across languages
     interface-text.md          Words inside a product
-    product-copy.md            Marketing pages
+    marketing-copy.md            Marketing pages
     documentation.md
     docs-structure.md
     change-notes.md
@@ -33,7 +33,8 @@ references/
   review/                      Checks run with a reader who has no context
     cold-reader.md
     tree-test.md
-evals/                         Behavioral review cases
+sources/                       Where each reference's rules come from, under the same path
+evals/                         Benchmark, corpus, and behavioral review cases
 ```
 
 Language-specific rules belong in that language's folder. Process that every branch shares belongs in `SKILL.md`. Advice about building paragraphs and lists belongs in `references/composition/`, and advice about one writing form belongs in `references/formats/`. A new reference needs a link from the step in `SKILL.md` that reads it, so the agent knows when to load it.
@@ -42,7 +43,7 @@ Language-specific rules belong in that language's folder. Process that every bra
 
 1. Create `references/languages/<language-tag>/guide.md`, using a language tag such as `ja`, `fr`, or `pt-BR`. Include a region when the guidance depends on it.
 2. Describe the audience, sentence construction, tone, and local usage. Include original before-and-after examples for messages, product copy, and longer writing, plus a passage that should stay unchanged. Use the existing guides as starting points.
-3. Add `punctuation.md` for context-dependent punctuation and link it from the guide. Keep a short reference list beside the guidance it supports. Use the research process below.
+3. Add `punctuation.md` for context-dependent punctuation and link it from the guide. List where its rules come from in `sources/languages/<language-tag>/punctuation.md`. Use the research process below.
 4. Add `terminology.md` only if the vocabulary guidance needs a separate file. Link it from the guide and explain when to read it. Keep meanings and exceptions beside each term.
 5. Link the guide from `SKILL.md` and the supported-language list in `README.md`. Add review cases in `evals/<language-tag>.md`, linked from [evals/README.md](evals/README.md).
 
@@ -106,7 +107,7 @@ Recommendation: proposed guidance and when it applies
 Limits: counterexamples, missing context, or uncertain provenance
 ```
 
-Summarize in your own words. Keep durable source links and qualifications beside the relevant guidance. Leave browsing history and access logs in the pull request, not separate skill files.
+Summarize in your own words. Put durable source links and their qualifications in `sources/`, under the same path as the reference they support. An agent reads every reference it loads, so evidence stays out of the way there and in reach of a reviewer. Leave browsing history and access logs in the pull request, not separate skill files.
 
 ### 5. Try the guidance on fresh examples
 

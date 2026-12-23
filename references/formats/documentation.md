@@ -63,9 +63,3 @@ Editing judgment: keep all three statements. The input is already clear; convert
 Read as the intended newcomer or reviewer. Check that every needed prerequisite is stated, steps can be followed in order, names match the system, and success or failure is recognizable. Check that a decision document distinguishes evidence, recommendation, and unresolved choices. Preserve the agreed scope and all material exceptions. Use descriptive headings and links to help readers find information again.
 
 Your own read cannot catch a gap you fill from memory. For a page readers will act on, finish with the [cold reader](../review/cold-reader.md).
-
-## Sources
-
-- Mark Baker, [*Every Page is Page One*](https://xmlpress.net/publications/eppo/) (XML Press, 2013): readers land on individual pages from search, so each page must stand alone and link its context.
-- Nielsen Norman Group, [Information Scent](https://www.nngroup.com/articles/information-scent/): labels let readers predict what a link leads to.
-- Fuma Nama, [How to write good docs](https://www.fuma-nama.dev/blog/good-docs): one page per topic, no duplicated pages, collapsible deep dives, coverage beyond the happy path, code examples over prose, glossaries, and generated references.

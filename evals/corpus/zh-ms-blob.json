@@ -1,0 +1,8 @@
+{
+  "id": "zh-ms-blob",
+  "language": "zh-TW",
+  "kind": "slop",
+  "form": "開發者文件的一節",
+  "source": "Machine translation by Microsoft Learn, CC BY 4.0, https://learn.microsoft.com/zh-tw/azure/storage/blobs/storage-blobs-introduction",
+  "text": "Azure Blob 儲存體是 Microsoft 針對雲端推出的物件儲存體解決方案。 Blob 儲存體經過最佳化，已能妥善儲存大量的非結構化資料。 非結構化資料是不遵守特定資料模型或定義的資料，例如文字或二進位資料。\n\n使用者或用戶端應用程式可透過 HTTP 或 HTTPS 從世界任何地方存取 Blob 儲存體 中的物件。 你可以透過 Azure 儲存體 REST API、Azure PowerShell、Azure CLI，或Azure 儲存體用戶端函式庫存取Blob 儲存體物件。 客戶端函式庫支援不同語言，包括：\n\n用戶端也可以使用 SSH 檔案傳輸通訊協定 (SFTP) 安全地連線到 Blob 儲存體，並使用網路檔案系統 (NFS) 3.0 通訊協定裝載 Blob 儲存體容器。"
+}

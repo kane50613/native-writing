@@ -1,0 +1,11 @@
+{
+  "id": "en-pr-gglite",
+  "language": "en",
+  "kind": "slop",
+  "form": "a pull request description",
+  "source": "Written by GitHub Copilot. Fetched when the benchmark runs, because it belongs to its repository.",
+  "fetch": {
+    "pr": "yihui/gglite#84",
+    "sha256": "1410e7cdfe28ed3f20d2fb3d072eea322ce79b86d9841e0b53ae19b385fe7be9"
+  }
+}

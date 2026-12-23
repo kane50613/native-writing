@@ -1,0 +1,8 @@
+{
+  "id": "en-human-sqlite-edge",
+  "language": "en",
+  "kind": "human",
+  "form": "a documentation passage",
+  "source": "SQLite documentation, public domain, https://www.sqlite.org/whentouse.html",
+  "text": "Client/server SQL database engines strive to implement a shared repository of enterprise data. They emphasize scalability, concurrency, centralization, and control. SQLite strives to provide local data storage for individual applications and devices. SQLite emphasizes economy, efficiency, reliability, independence, and simplicity.\n\nBecause an SQLite database requires no administration, it works well in devices that must operate without expert human support. SQLite is a good fit for use in cellphones, set-top boxes, televisions, game consoles, cameras, watches, kitchen appliances, thermostats, automobiles, machine tools, airplanes, remote sensors, drones, medical devices, and robots: the \"internet of things\".\n\nClient/server database engines are designed to live inside a lovingly-attended datacenter at the core of the network. SQLite works there too, but SQLite also thrives at the edge of the network, fending for itself while providing fast and reliable data services to applications that would otherwise have dodgy connectivity."
+}

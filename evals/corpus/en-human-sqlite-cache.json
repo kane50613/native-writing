@@ -1,0 +1,8 @@
+{
+  "id": "en-human-sqlite-cache",
+  "language": "en",
+  "kind": "human",
+  "form": "a documentation passage",
+  "source": "SQLite documentation, public domain, https://www.sqlite.org/whentouse.html",
+  "text": "The same thing can be done with an enterprise client/server database, of course. The advantage of SQLite is that it is easier to install and use and the resulting database is a single file that can be written to a USB memory stick or emailed to a colleague.\n\nMany applications use SQLite as a cache of relevant content from an enterprise RDBMS. This reduces latency, since most queries now occur against the local cache and avoid a network round-trip. It also reduces the load on the network and on the central database server. And in many cases, it means that the client-side application can continue operating during network outages."
+}

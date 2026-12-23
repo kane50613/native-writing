@@ -1,0 +1,16 @@
+{
+  "id": "en-incident",
+  "language": "en",
+  "kind": "slop",
+  "form": "a public incident report",
+  "source": "Written by claude-haiku-4-5 or later from these facts, asked only to be professional and engaging",
+  "facts": [
+    "Uploads failed from 09:12 to 10:47 UTC on May 6",
+    "About 4% of uploads failed",
+    "A certificate on an internal storage gateway expired",
+    "Renewal had been automated but the job had been failing since April",
+    "Failed uploads were not stored; users must upload again",
+    "An alert now fires 14 days before any certificate expires"
+  ],
+  "text": "**Incident Report: Upload Disruption on May 6**\n\n**Summary**\n\nBetween 09:12 and 10:47 UTC on May 6, a subset of file uploads failed. Approximately 4% of upload attempts during this window were affected. The root cause was an expired certificate on an internal storage gateway. We apologize for the disruption and have put measures in place to prevent a recurrence.\n\n**What Happened**\n\nAt 09:12 UTC, a certificate protecting an internal storage gateway expired. Once it lapsed, connections that required it were rejected, and uploads routed through that gateway failed.\n\nCertificate renewal was meant to be automated. However, the automated renewal job had been failing since April, and the failure went unnoticed, so the certificate was not renewed before it expired.\n\n**Impact**\n\n- **Affected window:** 09:12 to 10:47 UTC, May 6 (about 1 hour and 35 minutes)\n- **Scope:** Approximately 4% of uploads\n- **Data loss:** Failed uploads were not stored. Affected users will need to upload their files again.\n\n**Resolution**\n\nThe certificate was renewed and service was restored at 10:47 UTC.\n\n**Preventive Measures**\n\nTo catch problems like this earlier, we have added an alert that fires 14 days before any certificate expires. This gives our team time to investigate and resolve renewal failures well before they can affect users.\n\n**Next Steps for Affected Users**\n\nIf your upload failed between 09:12 and 10:47 UTC on May 6, please upload the file again. Service is operating normally.\n\nWe appreciate your patience and understanding. If you have questions or believe you were affected in a way not described here, please contact our support team."
+}

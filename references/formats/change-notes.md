@@ -17,7 +17,7 @@ Each sentence must change what its reader does or understands. Delete a sentence
 
 ## PR body
 
-Unless the repository has a template, the body is an optional issue line and two sections:
+When you edit a body that reviewers can already scan, keep its headings and labels and fix the sentences. When you write one, and the repository has no template, use an optional issue line and two sections:
 
 ```markdown
 Fixes #<issue>

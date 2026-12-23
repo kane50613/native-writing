@@ -1,0 +1,11 @@
+{
+  "id": "en-pr-scaffold",
+  "language": "en",
+  "kind": "slop",
+  "form": "a pull request description",
+  "source": "Written by GitHub Copilot. Fetched when the benchmark runs, because it belongs to its repository.",
+  "fetch": {
+    "pr": "aisolutionscy-tech/orbit-agents#3",
+    "sha256": "3617373f91206fa947377f1c3349ce8726a9ca6cd1f13d119629a06204cb3dbd"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "en-landing-gemini",
+  "language": "en",
+  "kind": "slop",
+  "form": "a Product Hunt launch post",
+  "source": "Written by gemini-4-neon-low from these facts, with no style instruction",
+  "facts": [
+    "Product: Ledgerly, bookkeeping for freelancers",
+    "Imports bank transactions once a day",
+    "Suggests a category; the user confirms it",
+    "Exports a CSV for an accountant",
+    "Free for 30 days, then $9 a month",
+    "No phone app yet"
+  ],
+  "text": "Hey Product Hunt! I’m launching Ledgerly, a simple bookkeeping tool built specifically for freelancers.\n\nMost accounting software is built for companies with payroll, inventory, and finance teams. If you’re working for yourself, you usually just need to keep track of what came in, what went out, and hand something clean to your accountant at tax time.\n\nHere is how Ledgerly works:\n\n- **Daily bank imports:** Connect your bank once and Ledgerly pulls in new transactions automatically every day.\n- **Category suggestions:** Ledgerly suggests a category for each transaction, and you confirm or change it with a click.\n- **Accountant-ready exports:** Whenever you need it, export a clean CSV formatted to hand straight to your accountant.\n\n**Pricing:** Free for 30 days, then $9/month.\n\n**One caveat:** It’s web-only for now—there is no phone app yet.\n\nI’d love to hear how you currently handle your freelance bookkeeping and what’s missing here. Happy to answer any questions in the comments!"
+}

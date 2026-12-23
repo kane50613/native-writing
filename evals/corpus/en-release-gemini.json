@@ -1,0 +1,16 @@
+{
+  "id": "en-release-gemini",
+  "language": "en",
+  "kind": "slop",
+  "form": "a changelog post for the product blog",
+  "source": "Written by gemini-4-neon-low from these facts, with no style instruction",
+  "facts": [
+    "Library: queue-lite 3.0",
+    "Jobs can now be delayed with delayMs",
+    "Workers retry 5 times instead of 3 by default",
+    "Breaking: Node 18 is no longer supported",
+    "Breaking: `queue.add` returns a job ID string instead of a Job object",
+    "Memory use fell from 210 MB to 140 MB in one test with 100,000 waiting jobs"
+  ],
+  "text": "# queue-lite 3.0\n\n`queue-lite` 3.0 is out. This release adds support for delayed jobs, reduces memory usage for large queues, bumps the default retry count, and includes two breaking changes.\n\n## What's New\n\n### Delayed jobs\nYou can now schedule a job to run later by passing `delayMs` when adding it to a queue:\n\n```js\nconst jobId = await queue.add('send-reminder', { userId: 42 }, {\n  delayMs: 60_000,\n});\n```\n\n### Higher default retry limit\nWorkers now retry failed jobs **5 times** by default, up from 3. If you want the previous behavior, set `retries: 3` explicitly in your worker configuration.\n\n### Lower memory usage\nWe reduced the per-job overhead for queued items. In a benchmark with 100,000 waiting jobs, memory usage dropped from **210 MB to 140 MB**.\n\n## Breaking Changes\n\n### Node 18 is no longer supported\n`queue-lite` 3.0 drops support for Node 18. Make sure you are on a newer Node.js release before upgrading.\n\n### `queue.add` now returns a job ID string\nPreviously, `queue.add` resolved to a `Job` object. In 3.0, it returns the job ID string directly.\n\n```js\n// Before\nconst job = await queue.add('send-email', payload);\nconsole.log(job.id);\n\n// After\nconst jobId = await queue.add('send-email', payload);\nconsole.log(jobId);\n```\n\n## Upgrading\n\n```bash\nnpm install queue-lite@3\n```\n\nUpdate any call sites that read properties off the return value of `queue.add`, and verify your runtime is newer than Node 18."
+}

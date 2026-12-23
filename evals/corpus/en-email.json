@@ -1,0 +1,15 @@
+{
+  "id": "en-email",
+  "language": "en",
+  "kind": "slop",
+  "form": "an email to a customer",
+  "source": "Written by claude-haiku-4-5 or later from these facts, asked only to be professional and engaging",
+  "facts": [
+    "Their refund of $48 was approved today",
+    "It takes 5 to 10 business days to appear",
+    "It goes to the original card",
+    "The card ending 4417 expired; banks usually forward the money, but not always",
+    "If it has not arrived by June 20, reply to this email"
+  ],
+  "text": "Subject: Your $48.00 Refund Has Been Approved\n\nDear [Customer Name],\n\nGood news: your refund of $48.00 has been approved.\n\nThe refund is on its way to the original card used for your purchase. Once it's processed, it typically takes 5 to 10 business days to appear on your statement.\n\nWe noticed the card ending in 4417 has expired. Banks usually forward funds to a replacement card, but this doesn't always happen. If the refund hasn't appeared by June 20, please reply to this email and we'll look into it right away.\n\nThank you for your patience, and we appreciate your business.\n\nWarm regards,\n\n[Your Name]\n[Company Name]"
+}

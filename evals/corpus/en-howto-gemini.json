@@ -1,0 +1,17 @@
+{
+  "id": "en-howto-gemini",
+  "language": "en",
+  "kind": "slop",
+  "form": "a short onboarding tutorial section",
+  "source": "Written by gemini-4-neon-low from these facts, with no style instruction",
+  "facts": [
+    "Task: move a workspace to another owner",
+    "Only the current owner can do it",
+    "Settings > Workspace > Transfer ownership",
+    "The new owner must already be an admin",
+    "They get an email and have 7 days to accept",
+    "Billing details do not move; the new owner adds a card",
+    "Until they accept, nothing changes"
+  ],
+  "text": "## Transferring Workspace Ownership\n\nIf you need to hand over a workspace to someone else on your team, you can transfer ownership directly from your workspace settings.\n\n**Before you start:**\n* Only the current workspace owner can initiate a transfer.\n* The person receiving ownership must already be an **Admin** in the workspace.\n\n**How to transfer ownership:**\n1. Go to **Settings > Workspace > Transfer ownership**.\n2. Select the admin you want to make the new owner and confirm the transfer.\n\n**What happens next:**\n* The new owner will receive an email invitation and has **7 days** to accept.\n* Nothing changes until they accept—you will remain the owner and retain full control in the meantime.\n* Your billing details will not carry over. Once the transfer is accepted, the new owner will need to add their own payment card to keep the workspace active."
+}

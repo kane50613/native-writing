@@ -1,0 +1,15 @@
+{
+  "id": "en-x-pricing",
+  "language": "en",
+  "kind": "slop",
+  "form": "a pricing change email to customers",
+  "source": "Written by gemini-4-neon-low from these facts, with no style instruction",
+  "facts": [
+    "The Team plan goes from $12 to $15 per seat on September 1",
+    "Yearly customers keep the old price until they renew",
+    "Anyone can switch to yearly before September 1 and lock $12 for a year",
+    "The Free plan does not change",
+    "The last price change was in 2022"
+  ],
+  "text": "Subject: Upcoming changes to Team plan pricing\n\nHi there,\n\nWe're writing to let you know about an upcoming change to our Team plan pricing. Starting September 1, the Team plan will increase from $12 to $15 per seat per month.\n\nThis is our first price update since 2022. It allows us to keep investing in the product, reliability, and support you rely on.\n\nHere's what this means for your account:\n\n- **Monthly Team plans:** The new $15 per seat rate will take effect on your first billing cycle on or after September 1.\n- **Yearly Team plans:** Your current $12 per seat rate won't change until your next renewal.\n- **Lock in $12 for a year:** You can switch to yearly billing anytime before September 1 to keep the $12 per seat rate for the next 12 months.\n- **Free plan:** Nothing is changing—the Free plan stays free.\n\nYou can review or update your billing plan anytime in your account settings.\n\nIf you have any questions about your subscription or need help switching to a yearly plan, just reply to this email and we'll be happy to help.\n\nThanks for being a customer,\n[Your Name / Company Name]"
+}

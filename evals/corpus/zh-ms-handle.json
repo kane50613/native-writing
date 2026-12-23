@@ -1,0 +1,8 @@
+{
+  "id": "zh-ms-handle",
+  "language": "zh-TW",
+  "kind": "slop",
+  "form": "開發者文件的一節",
+  "source": "Machine translation by Microsoft Learn, CC BY 4.0, https://learn.microsoft.com/zh-tw/windows/win32/fileio/file-security-and-access-rights",
+  "text": "雖然 SYNCHRONIZE 存取權是在標準存取權限清單中定義為在其中一個等候函式中指定檔句柄的許可權，但在使用異步檔案 I/O 作業時，您應該等候正確設定的 OVERLAPPED 結構中包含的事件句柄，而不是使用檔案句柄搭配 SYNCHRONIZE 存取權限進行同步處理。\n\nWindows 會比較要求的訪問許可權和線程存取令牌中的資訊，以及檔案或目錄對象的安全性描述元中的資訊。 如果比較並未禁止授與所有要求的訪問許可權，則會將物件的句柄傳回至線程，並授與訪問許可權。 如需此程式的詳細資訊，請參閱 線程與安全性實體對象之間的互動。"
+}

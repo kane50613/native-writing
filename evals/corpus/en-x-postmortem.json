@@ -1,0 +1,15 @@
+{
+  "id": "en-x-postmortem",
+  "language": "en",
+  "kind": "slop",
+  "form": "the summary section of an internal retrospective",
+  "source": "Written by claude-haiku from these facts, with no style instruction",
+  "facts": [
+    "The search rewrite shipped five weeks late",
+    "The estimate left out migrating 40 saved filters",
+    "Two of four engineers were moved to another project in week three",
+    "Results are faster: median 420 ms to 130 ms",
+    "Next time we list every existing integration before estimating"
+  ],
+  "text": "Summary\n\nThe search rewrite shipped five weeks later than planned. The original estimate did not include migrating the 40 saved filters that existing users rely on, and that omission accounted for much of the slip. In week three, two of the four engineers on the project were reassigned to another team, which further reduced capacity during the remaining work.\n\nThe work did achieve its main performance goal. Median search latency fell from 420 ms to 130 ms.\n\nGoing forward, we will list every existing integration, including saved data such as user filters, before producing an estimate. This should make hidden migration work visible early in planning."
+}

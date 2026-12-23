@@ -1,0 +1,16 @@
+{
+  "id": "en-landing",
+  "language": "en",
+  "kind": "slop",
+  "form": "a landing page section (headline, two short paragraphs, button)",
+  "source": "Written by claude-haiku-4-5 or later from these facts, asked only to be professional and engaging",
+  "facts": [
+    "Product: Ledgerly, bookkeeping for freelancers",
+    "Imports bank transactions once a day",
+    "Suggests a category; the user confirms it",
+    "Exports a CSV for an accountant",
+    "Free for 30 days, then $9 a month",
+    "No phone app yet"
+  ],
+  "text": "# Bookkeeping that runs itself, so you can get back to work\n\nLedgerly imports your bank transactions every day and suggests a category for each one. You review and confirm, so your books stay accurate without the weekly cleanup. When tax season arrives, export a clean CSV and send it straight to your accountant.\n\nStart with 30 days free. After that, Ledgerly is $9 a month, with no contracts to untangle. Spend less time on spreadsheets and more time on the client work you actually enjoy.\n\n[Start your free 30-day trial]"
+}

@@ -2,7 +2,7 @@
 
 An agent skill for writing a reader follows on the first read. It writes and edits app copy, websites, docs, PR descriptions, commit messages, blogs, slide decks, books, and messages, and adapts wording, tone, and punctuation to the reader and setting while preserving meaning.
 
-For documentation, it also tests the result. A reader with no context works through each page, and a tree test checks whether readers can find pages from the navigation labels alone. Its paragraph, list, and spacing rules cite the style guides and research they come from.
+For documentation, it also tests the result. A reader with no context works through each page, and a tree test checks whether readers can find pages from the navigation labels alone. Its rules cite the style guides and research they come from, and a [benchmark](evals/README.md#benchmark) checks that editing with the skill beats asking the same model plainly.
 
 Supports [English](references/languages/en/guide.md), [台灣繁中](references/languages/zh-TW/guide.md), [简体中文](references/languages/zh-CN/guide.md), and [日本語](references/languages/ja/guide.md).
 
@@ -43,4 +43,4 @@ Contribute a language or regional variety you write in, improve an example, or c
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the structure, research method, and review process.
 
-[Evaluation cases](evals/README.md) · [MIT License](LICENSE)
+[Benchmark and evaluation cases](evals/README.md) · [Sources](sources/) · [MIT License](LICENSE)
